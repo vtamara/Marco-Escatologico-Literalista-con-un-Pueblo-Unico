@@ -96,11 +96,11 @@ in divine revelation:
 | Person / Group | Text | How they enter the people of God |
 | :--- | :--- | :--- |
 | **Circumcised foreigners** | Gen 17:12-13, 23 | By Abraham's decision, not their own; they are a type of God's desire to include all the families of the earth (Gen 12:3; Isa 56:3-8) |
-| **Mixed multitude** | Ex 12:38 | Leaves Egypt with Israel; joins by faith the living God who saves |
-| **Resident foreigner** | Ex 12:48-49; Num 15:15-16; Lev 19:33-34 | Once circumcised, is "as one born in the land"; one and the same law for native and foreigner |
-| **Rahab** | Josh 2; 6:25; Mt 1:5; Heb 11:31 | Canaanite and prostitute; believes in the God of Israel and is incorporated; she is in the genealogy of Jesus |
+| **Mixed multitude** | Ex 12:38 | Leaves Egypt with Israel; joins by faith the living God who saves. Bruce Heckman (God's Heart and Mandate for Mission, §5) notes that the "kingdom of priests" of Ex 19:5-6 included foreigners who joined Israel: "It was never exclusive and blood line specific." |
+| **Resident foreigner** | Ex 12:48-49; Num 15:15-16; Lev 19:33-34 | Once circumcised, is "as one born in the land"; one and the same law for native and foreigner. |
+| **Rahab** | Josh 2; 6:25; Mt 1:5; Heb 11:31 | Canaanite and prostitute; she believes in the God of Israel and is incorporated. Bruce Heckman (God's Heart and Mandate for Mission, §6) notes that when Joshua met the commander of the LORD's army and asked "Are you for us or for our enemies?", the answer was "Neither": God shows no favoritism to any nation. Rahab's household was saved and later integrated into Israel; she is in the genealogy of Jesus. |
 | **Caleb** | Num 32:12; Josh 14:6-14 | As pastor Andy Hostteter noted, he is a Kenizzite (a foreigner); follows God with his whole heart and enters the promised land |
-| **Ruth** | Ruth 1:16-17; 4:13-17; Mt 1:5 | Moabite; the law excluded her (Deut 23:3), but God's grace receives her by faith; great-grandmother of David |
+| **Ruth** | Ruth 1:16-17; 4:13-17; Mt 1:5 | Moabite; the law excluded her (Deut 23:3), but God's grace receives her by faith; great-grandmother of David. Bruce Heckman (God's Heart and Mandate for Mission, §6) notes that Matthew includes Ruth and Rahab in Jesus' genealogy "as though they were native born," showing that the Messiah's ancestry is inclusive of the nations. |
 
 ### 2.3 The "Northern Israel" kept the name but was not the Israel of God
 
@@ -424,3 +424,4 @@ is offered for examination by Scripture and to the guidance of the Holy Spirit
 - *Kairos Palestine* (2009). Document of the Palestinian Christians.
 - https://en.wikipedia.org/wiki/John_Nelson_Darby
 - Ryrie, Charles C. Dispensationalism. Rev. and expanded ed. Chicago: Moody Press, 1995.
+- Heckman, Bruce. God's Heart and Mandate for Mission: The Call to Live Beyond Ourselves. 2nd ed. Lititz, PA: Partnership Publications, 2016.

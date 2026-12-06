@@ -116,7 +116,7 @@ Jacob to Israel by faith, Jew or Gentile (Gal 6:16).
 
 #### 2.3.1 The argument is not ours: it also exists among Jews
 
-The distinction "modern State ≠ Israel of God" **is not a Christian invention**:
+The distinction "modern State is not Israel of God" **is not a Christian invention**:
 Jewish currents also reject it (anti-Zionist ultra-Orthodox, Reform, critical 
 Zionists such as Buber, and secular Jews), each for its own reasons.
 

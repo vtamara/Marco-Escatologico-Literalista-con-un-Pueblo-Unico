@@ -1,6 +1,8 @@
 # Literalist Eschatological Framework with One People
 
-**Vladimir Támara Patiño** · [vtamara@pasosdejesus.org](mailto:vtamara@pasosdejesus.org) · 2026-11-08
+**Vladimir Támara Patiño** · [vtamara@pasosdejesus.org](mailto:vtamara@pasosdejesus.org) · 2026-11-08[^1]
+
+[^1]: With the assistance of DeepSeek.
 
 ---
 
@@ -63,7 +65,7 @@ consistent** with what we have been able to analyse in detail in Scripture, and
 that it is open to revision. Absolute truth belongs to God, and we see "through
 a glass, darkly" (1 Corinthians 13:12). The Holy Spirit is the one who guides
 into all truth (John 16:13), and to Him we pray in the name of Jesus to illumine
-what we still do not understand.
+what we still do not understand as weel as to the reader.
 
 ---
 
@@ -97,7 +99,7 @@ in divine revelation:
 | **Mixed multitude** | Ex 12:38 | Leaves Egypt with Israel; joins by faith the living God who saves |
 | **Resident foreigner** | Ex 12:48-49; Num 15:15-16; Lev 19:33-34 | Once circumcised, is "as one born in the land"; one and the same law for native and foreigner |
 | **Rahab** | Josh 2; 6:25; Mt 1:5; Heb 11:31 | Canaanite and prostitute; believes in the God of Israel and is incorporated; she is in the genealogy of Jesus |
-| **Caleb** | Num 32:12; Josh 14:6-14 | Kenizzite (a foreigner); follows God with his whole heart and enters the promised land |
+| **Caleb** | Num 32:12; Josh 14:6-14 | As pastor Andy Hostteter noted, he is a Kenizzite (a foreigner); follows God with his whole heart and enters the promised land |
 | **Ruth** | Ruth 1:16-17; 4:13-17; Mt 1:5 | Moabite; the law excluded her (Deut 23:3), but God's grace receives her by faith; great-grandmother of David |
 
 ### 2.3 The "Northern Israel" kept the name but was not the Israel of God
@@ -352,7 +354,7 @@ and their textual anchor, not a calendar.
 | Element | Typical dispensationalism | This framework |
 | :--- | :--- | :--- |
 | Church and Israel | Two peoples, two plans; the Church is a parenthesis | **One single people** through faith in Christ (Gal 6:16; Rom 11:17-24) |
-| AD 70 | Postponement of the kingdom; Israel's clock stops | **Closure of the Mosaic covenant** and of the temple as the centre of the covenant |
+| AD 70 | Postponement of the kingdom; Israel's clock stops | Christ death and resurrection closes the Mosaic Covenant, the destruction of the temple as physical centre of the covenant is **its Evidence**  |
 | Temple | Third physical temple in the tribulation and the millennium | **There is no third temple**: Christ is the temple (Jn 2:19-21; Rev 21:22) |
 | Millennium | Era of Jewish ethnic dominion with restoration of the law and the sacrifices | **Christ's reign over all nations** (Rev 20:4-6; Isa 65:20-25) |
 | Old Testament saints | Resurrected at the start of the millennium | **Resurrected at the final judgment** (inference; Dan 12:2; Rev 20:11-15) |
@@ -368,7 +370,7 @@ is in:
 
 ## 5. Conclusion
 
-**One single people.** The criterion for belonging to the people of God is faith
+**One single people.** Today, the criterion for belonging to the people of God is faith
 in Christ, not genealogy nor the sovereignty of a State (Gal 6:16; Rom 9:6-8;
 Rom 11:17-24). The Old Testament already showed it: the name "Israel" is
 received through wrestling and pleading (Gen 32:28; Hos 12:4), and Rahab, Ruth,

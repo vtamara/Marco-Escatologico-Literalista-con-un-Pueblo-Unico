@@ -53,9 +53,8 @@ of the expanded document.
 | Second coming at the end of the tribulation | Restoration of Levitical sacrifices in the millennium |
 
 Other interpretive hypotheses (such as the identification of Gog and Magog or of
-the 144,000) are treated in a work-in-progress document of the fuller
-eschatological proposal, with labelled inferences and open tensions
-[`Literalist-Eschatological-Framework-expanded.md`](Literalist-Eschatological-Framework-expanded.md).
+the 144,000) are treated in the expanded document (Támara Patiño 2026, §5-§8), with 
+labelled inferences and open tensions.
 
 ### 1.4 A note of epistemic humility
 
@@ -362,9 +361,7 @@ and their textual anchor, not a calendar.
 
 The full development (23 stages, resurrection in three phases, the millennium,
 the fitting of prophecies, open tensions and refutations of particular authors)
-is in:
-
-**[`Literalist-Eschatological-Framework-expanded.md`](Literalist-Eschatological-Framework-expanded.md)**
+is in the expanded document (Támara Patiño 2026, §4-§6).
 
 ---
 
@@ -421,7 +418,8 @@ is offered for examination by Scripture and to the guidance of the Holy Spirit
   (2015). Lecture "Christian Zionism as Imperial Theology" (Christ at the
   Checkpoint / Balfour Project). See §3.5.3 and expanded §8.5.
 - Smith, Robert O. *More Desired than Our Own Salvation*.
-- *Kairos Palestine* (2009). Document of the Palestinian Christians.
+- *Kairos Palestine* (2009). Document of the Palestinian Christians. 
 - https://en.wikipedia.org/wiki/John_Nelson_Darby
 - Ryrie, Charles C. Dispensationalism. Rev. and expanded ed. Chicago: Moody Press, 1995.
 - Heckman, Bruce. God's Heart and Mandate for Mission: The Call to Live Beyond Ourselves. 2nd ed. Lititz, PA: Partnership Publications, 2016.
+- Támara Patiño, V. (2026). Literalist Eschatological Framework with One People: Expanded Document in Progress. GitHub. https://github.com/vtamara/Marco-Escatologico-Literalista-con-un-Pueblo-Unico/blob/main/en/Literalist-Eschatological-Framework-expanded.md

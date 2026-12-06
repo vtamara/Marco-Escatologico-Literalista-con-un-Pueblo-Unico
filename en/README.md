@@ -65,7 +65,7 @@ consistent** with what we have been able to analyse in detail in Scripture, and
 that it is open to revision. Absolute truth belongs to God, and we see "through
 a glass, darkly" (1 Corinthians 13:12). The Holy Spirit is the one who guides
 into all truth (John 16:13), and to Him we pray in the name of Jesus to illumine
-what we still do not understand as weel as to the reader.
+what we still do not understand as well as to the reader.
 
 ---
 
@@ -354,7 +354,7 @@ and their textual anchor, not a calendar.
 | Element | Typical dispensationalism | This framework |
 | :--- | :--- | :--- |
 | Church and Israel | Two peoples, two plans; the Church is a parenthesis | **One single people** through faith in Christ (Gal 6:16; Rom 11:17-24) |
-| AD 70 | Postponement of the kingdom; Israel's clock stops | Christ death and resurrection closes the Mosaic Covenant, the destruction of the temple as physical centre of the covenant is **its Evidence**  |
+| AD 70 | Postponement of the kingdom; Israel's clock stops | Christ's death and resurrection closes the Mosaic Covenant, the destruction of the temple as physical centre of the covenant is **its Evidence**  |
 | Temple | Third physical temple in the tribulation and the millennium | **There is no third temple**: Christ is the temple (Jn 2:19-21; Rev 21:22) |
 | Millennium | Era of Jewish ethnic dominion with restoration of the law and the sacrifices | **Christ's reign over all nations** (Rev 20:4-6; Isa 65:20-25) |
 | Old Testament saints | Resurrected at the start of the millennium | **Resurrected at the final judgment** (inference; Dan 12:2; Rev 20:11-15) |

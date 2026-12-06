@@ -117,11 +117,11 @@ Jacob to Israel by faith, Jew or Gentile (Gal 6:16).
 #### 2.3.1 The argument is not ours: it also exists among Jews
 
 The distinction "modern State ≠ Israel of God" **is not a Christian invention**:
-it is also rejected by Jewish currents (anti-Zionist ultra-Orthodox, Reform,
-critical Zionists such as Buber, and secular Jews), each for its own reasons.
-This document does not deny Israel's right to exist, nor the right of Jews to
-live in the land: it asks for **the same measure for everyone**. Full
-development in §8.2 of the expanded document.
+Jewish currents also reject it (anti-Zionist ultra-Orthodox, Reform, critical 
+Zionists such as Buber, and secular Jews), each for its own reasons.
+
+This document does not deny Israel's right to exist,  but the divine function 
+that Dispensationalism attributes to it is denied.
 
 ### 2.4 The cessation of the temple as the centre of the covenant
 
